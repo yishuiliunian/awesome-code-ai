@@ -70,6 +70,7 @@ A list of AI coding tools (assistants, completion, refactoring, etc.).
 - [Augment](https://www.augmentcode.com/) - Context-aware completions for enterprise teams.
 - [Poolside](https://poolside.ai/) - Assistant specialized in software engineering tasks.
 - [Sourcegraph Amp](https://ampcode.com/) - Agent that helps you build, debug, and understand code.
+- [AgentsMesh](https://agentsmesh.ai) - Self-hostable AI Agent Workforce Platform that orchestrates multiple CLI coding agents (Claude Code, Codex CLI, Gemini CLI, Aider, OpenCode) across remote AI workstations with PTY sandbox + git worktree isolation, channels-based collaboration, built-in Kanban, and per-pod MCP server.
 
 
 ## Code review
